@@ -65,20 +65,20 @@
     },
     {
       "FechaFracPozo1": "STDBY",
-      "FechaFracPozo2": "",
+      "FechaFracPozo2": "STDBY",
       "FechaFracPozo3": "STDBY",
       "FechaFracPozo4": "",
       "FechaFracPozo5": "",
       "FechaFracPozo6": "",
       "Fila": "#01",
       "SecuenciaPozo1": "46366.9694444444",
-      "SecuenciaPozo2": "",
+      "SecuenciaPozo2": "46368.7083333333",
       "SecuenciaPozo3": "46367.4972222222",
       "SecuenciaPozo4": "",
       "SecuenciaPozo5": "",
       "SecuenciaPozo6": "",
       "TPNPozo1": "6614",
-      "TPNPozo2": "",
+      "TPNPozo2": "6618",
       "TPNPozo3": "6589",
       "TPNPozo4": "",
       "TPNPozo5": "",
@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-13T06:59:07.8327732Z",
+  "lastUpdate": "2026-12-13T07:05:58.1811339Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
