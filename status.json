@@ -81,7 +81,7 @@
       "TPNPozo2": "6618",
       "TPNPozo3": "6589",
       "TPNPozo4": "6617",
-      "TPNPozo5": "",
+      "TPNPozo5": "6589",
       "TPNPozo6": ""
     },
     {
@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-13T07:06:28.9692651Z",
+  "lastUpdate": "2026-12-13T07:07:06.1950542Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
