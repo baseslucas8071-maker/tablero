@@ -101,8 +101,8 @@
       "TPNPozo1": "6566",
       "TPNPozo2": "6570",
       "TPNPozo3": "6541",
-      "TPNPozo4": "",
-      "TPNPozo5": "",
+      "TPNPozo4": "6569",
+      "TPNPozo5": "6541",
       "TPNPozo6": ""
     },
     {
@@ -122,8 +122,8 @@
       "TPNPozo1": "6518",
       "TPNPozo2": "6522",
       "TPNPozo3": "6493",
-      "TPNPozo4": "",
-      "TPNPozo5": "",
+      "TPNPozo4": "6521",
+      "TPNPozo5": "6493",
       "TPNPozo6": ""
     },
     {
@@ -143,8 +143,8 @@
       "TPNPozo1": "6470",
       "TPNPozo2": "6474",
       "TPNPozo3": "6445",
-      "TPNPozo4": "",
-      "TPNPozo5": "",
+      "TPNPozo4": "6473",
+      "TPNPozo5": "6445",
       "TPNPozo6": ""
     },
     {
@@ -164,7 +164,7 @@
       "TPNPozo1": "6422",
       "TPNPozo2": "6426",
       "TPNPozo3": "6397",
-      "TPNPozo4": "",
+      "TPNPozo4": "6425",
       "TPNPozo5": "",
       "TPNPozo6": ""
     },
@@ -185,7 +185,7 @@
       "TPNPozo1": "6374",
       "TPNPozo2": "6378",
       "TPNPozo3": "6349",
-      "TPNPozo4": "",
+      "TPNPozo4": "6377",
       "TPNPozo5": "",
       "TPNPozo6": ""
     },
@@ -206,7 +206,7 @@
       "TPNPozo1": "6326",
       "TPNPozo2": "6330",
       "TPNPozo3": "6301",
-      "TPNPozo4": "",
+      "TPNPozo4": "6329",
       "TPNPozo5": "",
       "TPNPozo6": ""
     },
@@ -227,7 +227,7 @@
       "TPNPozo1": "6278",
       "TPNPozo2": "6282",
       "TPNPozo3": "6253",
-      "TPNPozo4": "",
+      "TPNPozo4": "6281",
       "TPNPozo5": "",
       "TPNPozo6": ""
     },
@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-16T13:42:35.2484122Z",
+  "lastUpdate": "2026-12-16T13:43:34.9096964Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
