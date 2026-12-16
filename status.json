@@ -98,7 +98,7 @@
       "SecuenciaPozo4": "",
       "SecuenciaPozo5": "",
       "SecuenciaPozo6": "",
-      "TPNPozo1": "",
+      "TPNPozo1": "6566",
       "TPNPozo2": "",
       "TPNPozo3": "",
       "TPNPozo4": "",
@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-16T07:47:07.5880503Z",
+  "lastUpdate": "2026-12-16T08:20:01.1236232Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
