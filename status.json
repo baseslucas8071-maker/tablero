@@ -65,8 +65,8 @@
     },
     {
       "FechaFracPozo1": "46372",
-      "FechaFracPozo2": "FRACTURA",
-      "FechaFracPozo3": "STDBY",
+      "FechaFracPozo2": "46372",
+      "FechaFracPozo3": "FRACTURA",
       "FechaFracPozo4": "STDBY",
       "FechaFracPozo5": "STDBY",
       "FechaFracPozo6": "",
@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-16T07:23:01.6230592Z",
+  "lastUpdate": "2026-12-16T07:47:07.5880503Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
