@@ -165,7 +165,7 @@
       "TPNPozo2": "6426",
       "TPNPozo3": "6397",
       "TPNPozo4": "6425",
-      "TPNPozo5": "",
+      "TPNPozo5": "6397",
       "TPNPozo6": ""
     },
     {
@@ -186,7 +186,7 @@
       "TPNPozo2": "6378",
       "TPNPozo3": "6349",
       "TPNPozo4": "6377",
-      "TPNPozo5": "",
+      "TPNPozo5": "6349",
       "TPNPozo6": ""
     },
     {
@@ -207,7 +207,7 @@
       "TPNPozo2": "6330",
       "TPNPozo3": "6301",
       "TPNPozo4": "6329",
-      "TPNPozo5": "",
+      "TPNPozo5": "6301",
       "TPNPozo6": ""
     },
     {
@@ -228,7 +228,7 @@
       "TPNPozo2": "6282",
       "TPNPozo3": "6253",
       "TPNPozo4": "6281",
-      "TPNPozo5": "",
+      "TPNPozo5": "6253",
       "TPNPozo6": ""
     },
     {
@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-16T13:43:34.9096964Z",
+  "lastUpdate": "2026-12-16T13:44:09.1608602Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
