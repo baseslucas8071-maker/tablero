@@ -1513,7 +1513,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-16T05:53:48.1441190Z",
+  "lastUpdate": "2026-12-16T06:20:34.4784662Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
@@ -1529,7 +1529,7 @@
     },
     {
       "ITEM": "Flojet 533 EM",
-      "STOCK": "#VALUE!"
+      "STOCK": "42300 kg"
     },
     {
       "ITEM": "DRP-2340",
