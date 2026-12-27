@@ -1513,19 +1513,19 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-16T19:56:59.8061428Z",
+  "lastUpdate": "2026-12-27T01:33:11.2416409Z",
   "stock": [
     {
       "ITEM": "GAS OIL",
-      "STOCK": "1275085 lts"
+      "STOCK": "1076031 lts"
     },
     {
       "ITEM": "ARENA #100",
-      "STOCK": "0"
+      "STOCK": "0 tn"
     },
     {
       "ITEM": "ARENA #30/70",
-      "STOCK": "0"
+      "STOCK": "0 tn"
     },
     {
       "ITEM": "Flojet 533 EM",
